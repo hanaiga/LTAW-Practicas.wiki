@@ -2,10 +2,10 @@
 ![portada](https://github.com/hanaiga/LTAW-Practicas/blob/main/P0/Wiki/portada%20wiki.jpg?raw=true)
 
 # Índice
-* Mi CV
-* Descripción Equipo
-* Enlaces
-* Licencia
+* [Mi CV](https://github.com/hanaiga/LTAW-Practicas/wiki/PRACTICAS---LTAW#mi-cv)
+* [Descripción Equipo](https://github.com/hanaiga/LTAW-Practicas/wiki/PRACTICAS---LTAW#descripci%C3%B3n-equipo)
+* [Enlaces](https://github.com/hanaiga/LTAW-Practicas/wiki/PRACTICAS---LTAW#enlaces)
+* [Licencia](https://github.com/hanaiga/LTAW-Practicas/wiki/PRACTICAS---LTAW#licencia)
 
 ## MI CV
 ### **Datos personales**    
@@ -47,6 +47,6 @@
 ![Licencia](https://github.com/hanaiga/LTAW-Practicas/blob/main/P0/Wiki/Licencia.png?raw=true)  
   
 _Esta licencia permite que otros puedan descargar cosas de mi página web y compartirlas, siempre que se reconozca su autoría, pero no se pueden cambiar de ninguna manera ni se pueden utilizar comercialmente._
-Para mas información pincha visita el siguiente [Enlace](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+Para más información visita el siguiente -> [Enlace](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 
