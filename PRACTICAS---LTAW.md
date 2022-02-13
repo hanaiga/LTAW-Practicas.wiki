@@ -40,13 +40,13 @@
     
 ## Enlaces  
   
-* Mi perfil de [CSAI](https://github.com/hanaiga)
+* Mi perfil de [Github](https://github.com/hanaiga)
 * La pagina principal de [LTAW](https://github.com/myTeachingURJC/2021-2022-LTAW/wiki)
   
 ## Licencia
 ![Licencia](https://github.com/hanaiga/LTAW-Practicas/blob/main/P0/Wiki/Licencia.png?raw=true)  
   
 _Esta licencia permite que otros puedan descargar cosas de mi página web y compartirlas, siempre que se reconozca su autoría, pero no se pueden cambiar de ninguna manera ni se pueden utilizar comercialmente._
-Para más información visita el siguiente -> [Enlace](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+Para más información visita el siguiente [enlace](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 
 
