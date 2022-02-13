@@ -28,4 +28,6 @@
 * Swift
 * HTML
 * CSS
-
+  
+**Visita el CV que hice en CSAI**
+> [CV CSAI](https://hanaiga.github.io/2020-2021-CSAAI-Practicas/P1/)
