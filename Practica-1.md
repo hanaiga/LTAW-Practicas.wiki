@@ -1,3 +1,6 @@
+![portada](https://github.com/hanaiga/LTAW-Practicas/blob/main/P0/Wiki/portada%20wiki.jpg?raw=true)
+
+
 # Índice 
 * [Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/wiki/Practica-1#documentaci%C3%B3n-t%C3%A9cnica)
 * [Manual de usuario](https://github.com/hanaiga/LTAW-Practicas/wiki/Practica-1/_edit#manual-de-usuario)
