@@ -1,0 +1,65 @@
+# Índice 
+* 
+* Manual de usuario
+* Mejoras
+
+# Documentación técnica 
+Buenas! 
+En el siguiente [enlace](https://github.com/hanaiga/LTAW-Practicas/tree/main/P1) puedes encontrar todos los ficheros que nos permitieron crear nuestra tienda. 
+
+Para crear nuestra tienda hemos tenido que desarrollar tanto el front-end (cliente) como el back-end (servidor).
+
+## Front-end
+En este caso hemos tenido que crear la página HTML principal tienda.html que va a contener los productos y también su hoja de estilo tienda.css. 
+En la tienda tendremos 12 productos, los cuales, cada uno tienen su propio HTML pero usan la hoja de estilo de la página principal tienda.css. 
+
+Vamos a profundizar un poco mas en la página principal -> tienda.html
+* Head 
+1. Aquí definimos la hoja de estilo tienda.css
+* Body  
+1. establecemos la portada de la tienda
+2. Creamos la sección de mujeres
+3. Establecemos los primeros 3 productos de los perfumes de mujer
+4. Establecemos últimos 3 productos de los perfumes de mujer
+5. Creamos la sección de Hombres
+6. Establecemos los primeros 3 productos de los perfumes de hombre
+7. Establecemos últimos 3 productos de los perfumes de hombre
+8. Creamos la sección de contacto
+
+## Back-end
+En este caso nos entramos en el desarrollo del servidor, para ello, hemos creado un fichero de JavaScript llamado tienda.js que nos va a permitir ejecutar y interactuar con nuestra tienda del Front-end.
+
+Vamos a profundizar un poco en el contenido del tienda.js:
+1. Importamos los módulos http y fs
+2. Establecemos el puerto del servidor
+3. Creamos el servidor
+4. Obtenemos el fichero solicitado de la función de retro llamada
+5. Extraemos la extensión del fichero a devolver 
+6. Respondemos a la petición con 200 Ok o 404 Not Found
+7. Activamos servidor
+
+Aquí puedes visualizar el código desarrollado:  
+![server1](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-1.jpeg)
+![server2](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-2.jpeg)
+
+# Manual de usuario 
+Ya sabemos todo lo necesario para poner en marcha nuestra tienda, vamos a por ello!
+1. Lo primero que tenemos que hacer es abrir un terminar y activar el servidor con el siguiente comando: **node tienda.js**
+2. Abrimos un navegador y nos conectamos a nuestra ip local 127.0.0.1 o escribiendo localhost y el puerto donde escucha el servidor, en este caso 9090. 
+ 
+
+Algo así **localhost:9090**  
+
+Ya puedes visualizar la tienda!
+
+
+![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/tienda.jpeg)
+
+[Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/tienda.jpeg)
+3. Hacemos click sobre cualquier producto y podremos ver mas detalles del mismo. 
+4. Si te equivocas y en el navegador solicitas algún recurso que no sea el principal o algún producto, te dará error. 
+
+Listo!
+
+# Mejoras
+* 12 productos en total
