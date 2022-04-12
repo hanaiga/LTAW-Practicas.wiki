@@ -44,8 +44,8 @@ Vamos a profundizar un poco en el contenido del tienda.js:
 7. Activamos servidor
 
 Aquí puedes visualizar el código desarrollado:  
-![server1](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-1.jpeg)
-![server2](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-2.jpeg)
+![server1](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-1.png)
+![server2](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-2.png)
 
 # Manual de usuario 
 Ya sabemos todo lo necesario para poner en marcha nuestra tienda, vamos a por ello!
