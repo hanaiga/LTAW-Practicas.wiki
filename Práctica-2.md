@@ -20,19 +20,20 @@ En la tienda tendremos 12 productos, los cuales, cada uno tienen su propio HTML 
 Tambien tendremos los html de respuesta a las distintas acciones.
 
 En general tendremos los siguientes documentos hmtl:
-* tienda.html -> la tienda principal
-* m1.html al m6.html -> los perfumes de mujer
-* h1.html al h6.html -> los perfumes de hombre
-* compra.html -> la cesta de la compra
-* cesta-mal.html -> respuesta procesar la cesta sin iniciar sesion
-* datos-compra.html -> formulario de rellenar tarjeta y direccion
-* error.html -> error general
-* finalizar.html -> compra realizada
-* login-res-error.html -> cliente no registrado
-* login-res -> cliente registrado
-* login.html -> formulario para iniciar sesion
+* **tienda.html** --> la tienda principal
+* **m1.html - m6.html** --> los perfumes de mujer
+* **h1.html - h6.html** --> los perfumes de hombre
+* **compra.html** --> la cesta de la compra
+* **cesta-mal.html** --> respuesta procesar la cesta sin iniciar sesion
+* **datos-compra.html** -> formulario de rellenar tarjeta y direccion
+* **error.html** --> error general
+* **finalizar.html** --> compra realizada
+* **login-res-error.html** --> cliente no registrado
+* **login-res** --> cliente registrado
+* **login.html** --> formulario para iniciar sesion  
 
-Vamos a profundizar un poco mas en la página principal -> tienda.html
+### tienda.html
+Vamos a profundizar un poco ms en la página principal 
 * Head 
 1. Aquí definimos la hoja de estilo tienda.css
 * Body  
@@ -53,42 +54,57 @@ Vamos a profundizar un poco mas en la página principal -> tienda.html
 En este caso nos entramos en el desarrollo del servidor, para ello, hemos creado un fichero de JavaScript llamado tienda.js que nos va a permitir ejecutar y interactuar con nuestra tienda del Front-end.
 Tambien vamos a crear una base de datos de la tienda en formato json y un script js para las busquedas. 
 
+### Base de datos tienda.json
+
 La base de datos se compone de 3 secciones:
 * Productos --> Aqui se almacenan los datos de cada producto de la tienda.
 * Usuarios --> Aqui se almacenan los datos de los clientes.
 * Tramitar --> aqui se almcenan los datos de la compra.
 
-Cada seccion contiene:
--** Productos: **
-* Nombre
-* Descripcion
-* Precio
-* Stock
-- **Usuarios: **
+Cada seccion contiene:  
+- **Productos:**
+* Nombre --> nombre del producto
+* Descripcion --> Detalles del producto
+* Precio --> precio del producto
+* Stock --> unidades disponibles
+- **Usuarios:**
 * Usuario --> nombre de usuario
 * Nombre --> nombre real del cliente
 * Email --> correo del cliente
 * Password --> contraseña para inciar sesion
--**Tramitar**
-* Usuario -> el cliente que hizo la compra
-* Productos -> los productos de la cesta
-* tarjeta -> numero de tarjeta de credito
-* Direccion -> direccion de envio
+- **Tramitar:**
+* Usuario --> el cliente que hizo la compra
+* Productos --> los productos de la cesta
+* tarjeta --> numero de tarjeta de credito
+* Direccion --> direccion de envio
 
-# Tienda
+### Tienda.js
 
 Vamos a profundizar un poco en el contenido del tienda.js:
 1. Importamos los módulos http y fs
 2. Establecemos el puerto del servidor
 3. Creamos el servidor
-4. Obtenemos el fichero solicitado de la función de retro llamada
-5. Extraemos la extensión del fichero a devolver 
-6. Respondemos a la petición con 200 Ok o 404 Not Found
-7. Activamos servidor
+4. Extraemos los datos que necesitemos de la base de datos
+5. Obtenemos el recurso y los parametros 
+6. Solicitamos el recurso pedido
+7. Extraemos la extensión del fichero a devolver 
+8. Respondemos a la petición con 200 Ok o 404 Not Found
+9. Activamos servidor
 
-Aquí puedes visualizar el código desarrollado:  
-![server1](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-1.png)
-![server2](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-2.png)
+Dentro de las siguientes imágenes encontrarar explicaciones mas detalladas de cada cosa:  
+![server1](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-1.png)
+![server2](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-2.png)
+![server3](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-3.png)
+![server4](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-4.png)
+![server5](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-5.png)
+![server6](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-6.png)
+![server7](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-7.png)
+![server8](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-8.png)
+![server9](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-9.png)
+![server10](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-10.png)
+![server11](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-11.png)
+![server12](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-12.png)
+![server13](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/server-13.png)
 
 # Manual de usuario 
 Ya sabemos todo lo necesario para poner en marcha nuestra tienda, vamos a por ello!
@@ -100,14 +116,25 @@ Algo así **localhost:9090**
 
 Ya puedes visualizar la tienda!
 
+![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P2/tienda.png)
 
-![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/tienda.jpeg)
-
-[Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/tienda.jpeg)
-3. Hacemos click sobre cualquier producto y podremos ver mas detalles del mismo. 
+3. Hacemos click sobre cualquier producto y podremos ver mas detalles del mismo y agregarlo al carrito
+4. Si damos al icono de cesta podemos ver los productos que hemos añadido
+* Si le damos al botnon de finalizar compra de la cesta nos redirigirá a otro formulario.
+* Hay que rellenar los campos de direccion y tarjeta de credito.
+* Si no has iniciado sesion no podrás procesar la compra
+5. Si le damos al icono de login tendremos que rellenar el formulario del inicio de sesion.
+* Si estamos registrados nos dará la bienvenida
+* Si no estamos registrados nos dará error
+6. Si queremos buscar un elemento introducimos el nombre en la cajita de buscar
+* Si el producto está en la tienda y damos al boton buscar nos llevará a ese producto
+* Si el producto no está en la tienda y damos al boton buscar nos llevará a la pagina principal
 4. Si te equivocas y en el navegador solicitas algún recurso que no sea el principal o algún producto, te dará error. 
 
-Listo!
+Listo!  
+
+  
+Aquí podrás ver toda la documentacion desarrollada para crear la tienda ->  [Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/tienda.jpeg)
 
 # Mejoras
 * 12 productos en total
