@@ -2,11 +2,13 @@
 
 
 # Índice 
-* [Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/wiki/Practica-1#documentaci%C3%B3n-t%C3%A9cnica)
-* [Manual de usuario](https://github.com/hanaiga/LTAW-Practicas/wiki/Practica-1/_edit#manual-de-usuario)
-* [Mejoras](https://github.com/hanaiga/LTAW-Practicas/wiki/Practica-1/_edit#mejoras)
-* [Enlaces](https://github.com/hanaiga/LTAW-Practicas/wiki/PRACTICAS---LTAW#enlaces)
-* [Licencia](https://github.com/hanaiga/LTAW-Practicas/wiki/PRACTICAS---LTAW#licencia)
+* [Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#documentaci%C3%B3n-t%C3%A9cnica)
+* [Manual de usuario](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#manual-de-usuario)
+* [Mejoras](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#mejoras)
+* [Enlaces](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#enlaces)
+* [Licencia](
+***
+https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#licencia)
 
 # Documentación técnica 
 Buenas! 
@@ -54,11 +56,16 @@ Aquí puedes visualizar el código desarrollado:
 
 # Manual de usuario 
 Ya sabemos todo lo necesario para poner en marcha nuestra tienda, vamos a por ello!
-1. Antes de nada tenemos que saber si tenemos instalados los paquetes necesarios para hacer funcionar nuestro chat. Hay que instalar los siguientes paquetes:
-> npm install express
-> npm install websocket
-> npm install socket.io
-> npm install colors (voluntario)
+1. Antes de nada tenemos que saber si tenemos instalados los paquetes necesarios para hacer funcionar nuestro chat. Hay que instalar los siguientes paquetes:  
+  
+` npm install express  `  
+  
+` npm install websocket `     
+  
+` npm install socket.io `   
+  
+` npm install colors (voluntario) `  
+  
 1. Ahora tenemos que abrir un terminal y activar el servidor con el siguiente comando: **node server.js**
 2. Abrimos un navegador y nos conectamos a nuestra ip local 127.0.0.1 o escribiendo localhost y el puerto donde escucha el servidor, en este caso 9090. 
  
@@ -67,14 +74,16 @@ Algo así **localhost:9090**
 
 Ya puedes visualizar el chat!
 
-
+  
 ![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/chat1.png)
 
 3. Tenemos que introducir un nombre de usuario y ya podremos mandar mensajes!
 4. Si queremos ver otros detalles del chat, introducimos el comando /help y obtendremos mas información. 
+  
 ![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/chat2.png)
 
 5. Si introducimos por ejemplo el comando /time veremos lo siguiente :
+  
 ![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/chat3.png)
 
 Listo!
