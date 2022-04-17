@@ -6,9 +6,7 @@
 * [Manual de usuario](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#manual-de-usuario)
 * [Mejoras](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#mejoras)
 * [Enlaces](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#enlaces)
-* [Licencia](
-***
-https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#licencia)
+* [Licencia](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3/_edit#licencia)
 
 # Documentación técnica 
 Buenas! 
