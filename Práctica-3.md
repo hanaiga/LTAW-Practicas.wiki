@@ -48,30 +48,43 @@ En Resumen, en el servidor (server.js) hacemos lo siguiente:
 Aquí puedes ver el código entero con mas explicaciones. 
 
 Aquí puedes visualizar el código desarrollado:  
-![server1](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-1.png)
-![server2](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/p1-2.png)
+    
+![server1](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/server1.png)
+![server2](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/server2.png)
 
 # Manual de usuario 
 Ya sabemos todo lo necesario para poner en marcha nuestra tienda, vamos a por ello!
-1. Lo primero que tenemos que hacer es abrir un terminar y activar el servidor con el siguiente comando: **node tienda.js**
+1. Antes de nada tenemos que saber si tenemos instalados los paquetes necesarios para hacer funcionar nuestro chat. Hay que instalar los siguientes paquetes:
+> npm install express
+> npm install websocket
+> npm install socket.io
+> npm install colors (voluntario)
+1. Ahora tenemos que abrir un terminal y activar el servidor con el siguiente comando: **node server.js**
 2. Abrimos un navegador y nos conectamos a nuestra ip local 127.0.0.1 o escribiendo localhost y el puerto donde escucha el servidor, en este caso 9090. 
  
 
 Algo así **localhost:9090**  
 
-Ya puedes visualizar la tienda!
+Ya puedes visualizar el chat!
 
 
-![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/tienda.jpeg)
+![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/chat1.png)
 
-[Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/blob/main/P1/tienda.jpeg)
-3. Hacemos click sobre cualquier producto y podremos ver mas detalles del mismo. 
-4. Si te equivocas y en el navegador solicitas algún recurso que no sea el principal o algún producto, te dará error. 
+3. Tenemos que introducir un nombre de usuario y ya podremos mandar mensajes!
+4. Si queremos ver otros detalles del chat, introducimos el comando /help y obtendremos mas información. 
+![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/chat2.png)
+
+5. Si introducimos por ejemplo el comando /time veremos lo siguiente :
+![tienda](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/chat3.png)
 
 Listo!
 
 # Mejoras
-* 12 productos en total
+* Se introduce el nombre de usuario
+* Sonido de notificación cuando llega nuevo mensaje
+* Los usuarios conectados
+* Comando de ver la hora
+* Escribiendo... cuando un user esta escribiendo
 
 ## Enlaces  
   
