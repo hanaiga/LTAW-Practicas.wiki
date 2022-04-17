@@ -47,7 +47,8 @@ En Resumen, en el servidor (server.js) hacemos lo siguiente:
   
 Aquí puedes ver el código entero con mas explicaciones. 
 
-Aquí puedes visualizar el código desarrollado:  
+Aquí puedes visualizar el código desarrollado: 
+`` 
     
 ![server1](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/server1.png)
 ![server2](https://github.com/hanaiga/LTAW-Practicas/blob/main/P3/public/server2.png)
