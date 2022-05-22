@@ -2,11 +2,11 @@
 
 
 # Índice 
-* [Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#documentaci%C3%B3n-t%C3%A9cnica)
-* [Manual de usuario](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#manual-de-usuario)
-* [Mejoras](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#mejoras)
-* [Enlaces](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#enlaces)
-* [Licencia](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-3#licencia)
+* [Documentación técnica](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#documentaci%C3%B3n-t%C3%A9cnica)
+* [Manual de usuario](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#manual-del-usuario)
+* [Mejoras](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#mejoras)
+* [Enlaces](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#enlaces)
+* [Licencia](https://github.com/hanaiga/LTAW-Practicas/wiki/Pr%C3%A1ctica-4#licencia)
 
 # Documentación técnica 
 Buenas! 
@@ -34,10 +34,10 @@ Aquí tenemos el código completo:
 ![](https://github.com/hanaiga/LTAW-Practicas/blob/main/P4/m4.jpeg)
 ![](https://github.com/hanaiga/LTAW-Practicas/blob/main/P4/m5.jpeg)
 
-## Proceso de renderizado (index.js)
+## Proceso de renderizado
 Este proceso esta compuesto por el programa principal que es index.js (la que renderiza la información de cada ventana) y la pagina principal(index.html).  
 
-### index.js 
+### Index.js 
   
 * Primero creamos los módulos que vamos a usar
 * Obtenemos los elementos de la interfaz
