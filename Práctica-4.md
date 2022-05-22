@@ -142,14 +142,23 @@ Y listo ya podemos empezar a usar nuestra interfaz gráfica !!
   
 ![](https://github.com/hanaiga/LTAW-Practicas/blob/main/P4/electron.jpeg)
 
+# Manual del usuario
+
+Para comenzar a usar la interfaz gráfica debes seguir estos pasos:  
+1. Debes abrir una terminar y ejecutar el comando **npm start**  
+  
+2. Una vez abierta la ventana gráfica debes copiar la URL que aparece y meterla en el navegador
+  
+3. Ya van apareciendo los mensajes en la interfaz!!
+  
+4. Si quieres mandar un mensaje de prueba, pulsa el botón. 
+  
+
 Listo!
 
 # Mejoras
-* Se introduce el nombre de usuario
-* Sonido de notificación cuando llega nuevo mensaje
-* Los usuarios conectados
-* Comando de ver la hora
-* Escribiendo... cuando un user esta escribiendo
+* Añadidos numero de usuarios conectados
+* Añadido directorio, plataforma y arquitectura. 
 
 ## Enlaces  
   
